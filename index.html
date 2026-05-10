@@ -6,7 +6,7 @@
     <title>母亲节快乐 | 温柔献礼</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="responsive-page">
     <header class="site-header">
       <nav class="navbar" aria-label="主导航">
         <a class="brand" href="#home" aria-label="母亲节主页">
@@ -29,6 +29,16 @@
     </header>
 
     <main>
+      <section class="top-banner" aria-label="母亲节快乐横幅">
+        <div class="top-banner-content">
+          <h1>母亲节快乐！</h1>
+          <p>
+            母亲节是表达感谢与爱的日子。它提醒我们珍惜妈妈长久以来的陪伴、照顾与鼓励，
+            也让平常藏在心里的祝福，在这一天被认真地说出口。
+          </p>
+        </div>
+      </section>
+
       <section class="hero" id="home" aria-label="母亲节横幅">
         <img class="hero-image" src="images/mothers-day-hero.png" alt="阳光下的母亲节鲜花、礼物和贺卡" />
         <div class="hero-overlay"></div>
@@ -57,6 +67,39 @@
         </div>
       </section>
 
+      <section class="section-inner image-story-section" aria-label="母亲节主题图片">
+        <div class="section-heading">
+          <p class="section-kicker">母亲节影像</p>
+          <h2>把温暖、鲜花和团圆放进页面里</h2>
+        </div>
+        <div class="image-story-grid">
+          <article class="image-story-card feature-card">
+            <img src="images/garden-hug.png" alt="母亲和孩子在春日花园里温柔拥抱" />
+            <div class="image-story-copy">
+              <p class="gift-tag">温暖拥抱</p>
+              <h3>花园里的亲子时刻</h3>
+              <p>柔和光线落在花园中，妈妈和孩子的拥抱让节日祝福变得真实可感。</p>
+            </div>
+          </article>
+          <article class="image-story-card">
+            <img src="images/carnation-bouquet.png" alt="粉色康乃馨花束和母亲节贺卡" />
+            <div class="image-story-copy">
+              <p class="gift-tag">粉色康乃馨</p>
+              <h3>春季花束</h3>
+              <p>康乃馨象征感谢、牵挂与温柔，是母亲节最经典的心意。</p>
+            </div>
+          </article>
+          <article class="image-story-card">
+            <img src="images/family-illustration.png" alt="温馨家庭合影卡通插画" />
+            <div class="image-story-copy">
+              <p class="gift-tag">家庭合影</p>
+              <h3>节日插画</h3>
+              <p>用明亮柔和的卡通画面，呈现全家一起庆祝母亲节的幸福氛围。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <section class="section-inner gift-section" id="gifts">
         <div class="section-heading">
           <p class="section-kicker">礼物推荐</p>
@@ -70,7 +113,7 @@
         </div>
         <div class="gift-grid">
           <article class="gift-card" data-category="care">
-            <div class="gift-media gift-care" aria-hidden="true"></div>
+            <img class="gift-media" src="images/gift-aromatherapy.png" alt="舒缓香氛礼盒" />
             <div class="gift-body">
               <p class="gift-tag">贴心护理</p>
               <h3>舒缓香氛礼盒</h3>
@@ -79,7 +122,7 @@
             </div>
           </article>
           <article class="gift-card" data-category="taste">
-            <div class="gift-media gift-tea" aria-hidden="true"></div>
+            <img class="gift-media" src="images/gift-tea.png" alt="春日花茶套装" />
             <div class="gift-body">
               <p class="gift-tag">生活品味</p>
               <h3>春日花茶套装</h3>
@@ -88,7 +131,7 @@
             </div>
           </article>
           <article class="gift-card" data-category="memory">
-            <div class="gift-media gift-album" aria-hidden="true"></div>
+            <img class="gift-media" src="images/gift-album.png" alt="家庭照片纪念册" />
             <div class="gift-body">
               <p class="gift-tag">珍藏回忆</p>
               <h3>家庭照片纪念册</h3>
@@ -97,7 +140,7 @@
             </div>
           </article>
           <article class="gift-card" data-category="care">
-            <div class="gift-media gift-spa" aria-hidden="true"></div>
+            <img class="gift-media" src="images/gift-spa.png" alt="肩颈放松体验" />
             <div class="gift-body">
               <p class="gift-tag">贴心护理</p>
               <h3>肩颈放松体验</h3>
@@ -113,6 +156,10 @@
           <div class="section-heading">
             <p class="section-kicker">家庭故事</p>
             <h2>那些被妈妈记住的小事，也值得被我们记住</h2>
+            <p class="story-warm-text">
+              家的温暖，常常藏在一顿热饭、一句叮嘱和一次等待里。妈妈把许多普通日子照顾得柔软明亮，
+              今天也让我们把爱和陪伴留给她。
+            </p>
           </div>
           <div class="story-list">
             <article>
